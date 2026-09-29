@@ -2,6 +2,14 @@
 
 **Compare proposed measurements by information gain, uncertainty reduction and declared cost.**
 
+## Notation Systems and this instrument
+
+**Notation Systems develops evidence-backed industrial intelligence and computational instrumentation, connecting expert knowledge and observations to bounded, inspectable work.** Its domains remain **PAYLOAD** (physical operations, facilities, materials and logistics, including Caravan), **LANDSHARK** (land/site and spatial constraints), and **TRADEWIND** (contracts, prices and exposure). PayloadOS/ESM govern industrial evidence/state; Dossier Services packages scoped service outputs.
+
+This instrument owns **advisory evaluation of declared measurement alternatives**, not candidate invention, acquisition authorization or spending. [Notations Systems Terminal (NET)](https://github.com/giasonpooni/Notations-Systems-Terminal) coordinates typed work while specialist repositories retain their mathematics and licences. Existing NET / `net` / `ciw` and `edspt` identities remain intact.
+
+The intended expertise-amplification path is **expert input → reviewed specification → bounded execution → observations and checks → separately authorized integration/release**. Manufacturing, robotics, materials, GIS/remote sensing, DSP and analytics are workload families, not completed adapters. Cartesian Graphics is the firm's games/graphics/physics/simulation label; 1792 is a reference workload, not empirical validation of an experimental design. Evidence, operation, execution, result and verification stay distinct. General capture and dependency-aware rebuilding are development targets; logical containers are not OS security sandboxes. Human effort should concentrate on consequential decisions, while review, cost, rework and domain-specific validation remain measured. Existing APIs, assumptions and licences are unchanged.
+
 | NET micro-tool | Identity and scope |
 | --- | --- |
 | User-facing name | **Sensor Placement** |

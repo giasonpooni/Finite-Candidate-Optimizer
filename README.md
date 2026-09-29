@@ -1,20 +1,20 @@
-# Sensor Placement
+# Notations SensorDesign
 
-**Compare proposed measurements by information gain, uncertainty reduction and declared cost.**
+**Compare supplied measurement candidates by local information, uncertainty reduction and declared cost.**
+
+[Run](#run) · [Budgeted design](#budgeted-next-observation) · [Research profile](#research-profile) · [Numerical rules](docs/NUMERICS.md)
 
 ## Notation Systems and this instrument
 
-**Notation Systems develops evidence-backed industrial intelligence and computational instrumentation, connecting expert knowledge and observations to bounded, inspectable work.** Its domains remain **PAYLOAD** (physical operations, facilities, materials and logistics, including Caravan), **LANDSHARK** (land/site and spatial constraints), and **TRADEWIND** (contracts, prices and exposure). PayloadOS/ESM govern industrial evidence/state; Dossier Services packages scoped service outputs.
+**Notation Systems — Frontier Tooling and Instrumentation for Digital Futures.** SensorDesign turns a finite set of declared measurement alternatives into inspectable scores and an advisory selection. It does not invent candidates, authorize acquisition or spend money.
 
-This instrument owns **advisory evaluation of declared measurement alternatives**, not candidate invention, acquisition authorization or spending. [Notations Systems Terminal (NET)](https://github.com/giasonpooni/Notations-Systems-Terminal) coordinates typed work while specialist repositories retain their mathematics and licences. Existing NET / `net` / `ciw` and `edspt` identities remain intact.
-
-The intended expertise-amplification path is **expert input → reviewed specification → bounded execution → observations and checks → separately authorized integration/release**. Manufacturing, robotics, materials, GIS/remote sensing, DSP and analytics are workload families, not completed adapters. Cartesian Graphics is the firm's games/graphics/physics/simulation label; 1792 is a reference workload, not empirical validation of an experimental design. Evidence, operation, execution, result and verification stay distinct. General capture and dependency-aware rebuilding are development targets; logical containers are not OS security sandboxes. Human effort should concentrate on consequential decisions, while review, cost, rework and domain-specific validation remain measured. Existing APIs, assumptions and licences are unchanged.
+[Notations Systems Terminal](https://github.com/giasonpooni/Notations-Systems-Terminal) coordinates supported work; this provider retains its mathematical implementation. Existing NET / `net` / `ciw` and EDSPT / `edspt` identities remain. Operational products and Cartesian Graphics' creative/IP work retain separate domain and release responsibilities. [Organization profile](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/b41b84922d4963a9206202029afd1e78b9451f9c/PUBLIC_POSITIONING.md).
 
 | NET micro-tool | Identity and scope |
 | --- | --- |
-| User-facing name | **Sensor Placement** |
+| User-facing name | **SensorDesign** (historical display: Sensor Placement) |
 | Proposed NET operation | `design.sensor_placement` |
-| Implementation repository | `Experiment-Design-Sensor-Placement-Testbed` |
+| Implementation repository | `Notations-SensorDesign-RunTime` |
 | Existing provider and import | Experiment Design and Sensor Placement Testbed / EDSPT; `edspt` |
 | Existing operation | `finite-candidate-information.v1`, with a separate additive budgeted operation |
 | Current boundary | Advisory ranking of a finite caller-supplied candidate set; no automatic generation of spatial locations |
@@ -26,13 +26,12 @@ coordinates and any budget. A selected candidate does not command equipment,
 reserve funds or start acquisition.
 
 NET owns session composition and dispatch; this provider owns information
-calculation and advisory ranking. **Observability Check** supplies complementary
+calculation and advisory ranking. **Observability** supplies complementary
 model diagnostics, and **Sensitivity** supplies derivative operations. Evidence,
 operation specifications, execution attempts and verification records remain
-distinct. Repository URLs, imports, operation IDs, contracts and licence terms
-are unchanged.
+distinct. Imports, operation IDs, contracts and licence terms are unchanged.
 
-[Notations Engineering Terminal (CIW)](https://github.com/giasonpooni/Notations-Engineering-Terminal) · [Stack placement and ownership](docs/STACK.md) · [License](LICENSE)
+[Notations Systems Terminal (CIW)](https://github.com/giasonpooni/Notations-Systems-Terminal) · [Stack placement and ownership](docs/STACK.md) · [License](LICENSE)
 
 A bounded mathematical instrument for ranking a finite set of supplied measurement candidates by their local information about explicitly declared parameters. Package: `edspt`. Status: executable synthetic reference operation, not a validated physical sensor-placement system.
 
@@ -65,7 +64,7 @@ Solid arrows show current local information calculation and ranking for each
 supplied alternative. Singular candidates remain in the result but cannot be
 selected. The labelled dotted arrow is a conceptual downstream relationship;
 an advisory selected ID does not start acquisition. See the
-[system diagram atlas](https://github.com/giasonpooni/Notations-Engineering-Terminal/blob/main/docs/DIAGRAMS.md).
+[system diagram atlas](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/main/docs/DIAGRAMS.md).
 
 ## Run
 
@@ -131,7 +130,7 @@ assert result.selected_candidate_id == "x"
 # x reduces covariance trace by 3.2; y would reduce it by 8.1 but costs 3.
 ```
 
-This operation is designed for Notations Engineering Terminal's existing CIW
+This operation is designed for Notations Systems Terminal's existing CIW
 identified-model experiment path: a model result and conditional GSIE state uncertainty bind the proposed measurements.
 State covariance conditional on fitted dynamics does not become uncertainty in
 the fitted model parameters. The complete result includes the prior baseline,
@@ -149,6 +148,14 @@ The optional adapter exports an explicit result mapping into the existing SET `n
 
 This establishes exchange conformance only. It is not native CIW execution, acquisition authorization, evidence admission, source attestation, or independent verification. Core numerical use does not require the exchange dependency.
 
+## Research profile
+
+**Question:** when does an additional measurement distinguish states or parameters that the current model leaves ambiguous? Use finite candidates with declared derivatives, covariance, prior and cost to study that question before adding a more elaborate agent planner.
+
+Measure ranking stability, uncertainty reduction under the model, singular/refused cases and downstream error on held-out simulated or measured cases. Do not equate a D-optimal score with global optimal sensing, calibrated real-world information gain or maximum investigation yield. Candidate generation and multistep acquisition policies are separate research problems.
+
+The wider programme studies whether these bounded decisions compose with retrieval, calibration and estimation while reducing total human/compute cost. Additional language/CUDA backends and telemetry require explicit implementation. [Research protocol](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/b41b84922d4963a9206202029afd1e78b9451f9c/RESEARCH_PROGRAMME.md).
+
 ## License
 
-MPL-2.0. See [LICENSE](LICENSE).
+MPL-2.0. See [LICENSE](LICENSE). Numerical code, tests, dependencies and release status are unchanged; this documentation reports no new qualification run.

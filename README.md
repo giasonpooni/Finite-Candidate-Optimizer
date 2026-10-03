@@ -4,11 +4,25 @@
 
 [Run](#run) · [Budgeted design](#budgeted-next-observation) · [Research profile](#research-profile) · [Numerical rules](docs/NUMERICS.md)
 
-## Notation Systems and this instrument
+## Organization
+
+**Notation Systems Inc** is the parent organization: a scientific computing and systems engineering company developing computational instruments, software and interactive environments for understanding and building physical and virtual systems.
+
+The company's development direction connects measurement, state estimation and sensor fusion, scientific modelling, simulation and execution, from materials and machines to interactive worlds.
+
+| Division | Focus |
+| --- | --- |
+| **Notations Gaming** | Games, graphics, world building, interactive environments and gameplay simulation. |
+| **Notations Manufacturing** | Design, machinery integration, process development, fabrication and production systems. |
+| **Notations Laboratories** | Research and experimental validation in scientific computing, measurement, physics and chemistry modelling, materials and simulation. |
+
+**Repository role:** Sensor Placement contributes advisory ranking of finite supplied measurement candidates to **Notations Laboratories**, supporting instrumentation planning in **Notations Manufacturing**. It informs future measurement and sensor fusion workflows through declared information, uncertainty and cost models; selections do not initiate acquisition or machinery control.
+
+## Instrument role
 
 **Notation Systems — Frontier Tooling and Instrumentation for Digital Futures.** SensorDesign turns a finite set of declared measurement alternatives into inspectable scores and an advisory selection. It does not invent candidates, authorize acquisition or spend money.
 
-[Notations Systems Terminal](https://github.com/giasonpooni/Notations-Systems-Terminal) coordinates supported work; this provider retains its mathematical implementation. Existing NET / `net` / `ciw` and EDSPT / `edspt` identities remain. Operational products and Cartesian Graphics' creative/IP work retain separate domain and release responsibilities. [Organization profile](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/b41b84922d4963a9206202029afd1e78b9451f9c/PUBLIC_POSITIONING.md).
+[Notations Systems Terminal](https://github.com/atomtrapping/Notations-Systems-Terminal) coordinates supported work; this provider retains its mathematical implementation. Existing NET / `net` / `ciw` and EDSPT / `edspt` identities remain. Operational products and Notations Gaming' creative/IP work retain separate domain and release responsibilities. [Current organization](#organization).
 
 | NET micro-tool | Identity and scope |
 | --- | --- |
@@ -31,7 +45,7 @@ model diagnostics, and **Sensitivity** supplies derivative operations. Evidence,
 operation specifications, execution attempts and verification records remain
 distinct. Imports, operation IDs, contracts and licence terms are unchanged.
 
-[Notations Systems Terminal (CIW)](https://github.com/giasonpooni/Notations-Systems-Terminal) · [Stack placement and ownership](docs/STACK.md) · [License](LICENSE)
+[Notations Systems Terminal (CIW)](https://github.com/atomtrapping/Notations-Systems-Terminal) · [Stack placement and ownership](docs/STACK.md) · [License](LICENSE)
 
 A bounded mathematical instrument for ranking a finite set of supplied measurement candidates by their local information about explicitly declared parameters. Package: `edspt`. Status: executable synthetic reference operation, not a validated physical sensor-placement system.
 
@@ -64,7 +78,7 @@ Solid arrows show current local information calculation and ranking for each
 supplied alternative. Singular candidates remain in the result but cannot be
 selected. The labelled dotted arrow is a conceptual downstream relationship;
 an advisory selected ID does not start acquisition. See the
-[system diagram atlas](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/main/docs/DIAGRAMS.md).
+[system diagram atlas](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/main/docs/DIAGRAMS.md).
 
 ## Run
 
@@ -154,7 +168,7 @@ This establishes exchange conformance only. It is not native CIW execution, acqu
 
 Measure ranking stability, uncertainty reduction under the model, singular/refused cases and downstream error on held-out simulated or measured cases. Do not equate a D-optimal score with global optimal sensing, calibrated real-world information gain or maximum investigation yield. Candidate generation and multistep acquisition policies are separate research problems.
 
-The wider programme studies whether these bounded decisions compose with retrieval, calibration and estimation while reducing total human/compute cost. Additional language/CUDA backends and telemetry require explicit implementation. [Research protocol](https://github.com/giasonpooni/Notations-Systems-Terminal/blob/b41b84922d4963a9206202029afd1e78b9451f9c/RESEARCH_PROGRAMME.md).
+The wider programme studies whether these bounded decisions compose with retrieval, calibration and estimation while reducing total human/compute cost. Additional language/CUDA backends and telemetry require explicit implementation. [Historical research protocol](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/b41b84922d4963a9206202029afd1e78b9451f9c/RESEARCH_PROGRAMME.md).
 
 ## License
 

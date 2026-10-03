@@ -24,7 +24,7 @@ operation specifications, execution attempts and verification records remain
 distinct. Repository URLs, imports, operation IDs, contracts and licence terms
 are unchanged.
 
-[Notations Engineering Terminal (CIW)](https://github.com/giasonpooni/Notations-Engineering-Terminal) · [Stack placement and ownership](docs/STACK.md) · [License](LICENSE)
+[Notations Engineering Terminal (CIW)](https://github.com/atomtrapping/Notations-Systems-Terminal) · [Stack placement and ownership](docs/STACK.md) · [License](LICENSE)
 
 A bounded mathematical instrument for ranking a finite set of supplied measurement candidates by their local information about explicitly declared parameters. Package: `edspt`. Status: executable synthetic reference operation, not a validated physical sensor-placement system.
 
@@ -71,7 +71,7 @@ Solid arrows show current local information calculation and ranking for each
 supplied alternative. Singular candidates remain in the result but cannot be
 selected. The labelled dotted arrow is a conceptual downstream relationship;
 an advisory selected ID does not start acquisition. See the
-[system diagram atlas](https://github.com/giasonpooni/Notations-Engineering-Terminal/blob/main/docs/DIAGRAMS.md).
+[system diagram atlas](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/main/docs/DIAGRAMS.md).
 
 ## Run
 

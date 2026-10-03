@@ -38,6 +38,18 @@ F_c = J_c^T R_c^{-1} J_c, \qquad \Lambda_c = \Lambda_0 + F_c.
 
 D-optimal ranking maximizes `log(det(Λc))`; A-optimal ranking minimizes `trace(Λc⁻¹)`. Both require numerically full-rank posterior precision. Singular candidates retain their information and rank diagnostics, have JSON `null` scores, and are not selected. If every candidate is singular, the selected ID is `null`. Equal computed scores are ordered by candidate ID.
 
+## Organization
+
+**Notation Systems Inc** is the parent organization.
+
+| Division | Focus |
+| --- | --- |
+| **Notations Gaming** | Games, graphics and interactive worlds. |
+| **Notations Manufacturing** | Industrial design, materials and manufacturing systems. |
+| **Notations Laboratories** | Research, scientific computing, simulation and experimental validation. |
+
+This repository contributes sensor placement and observation design tools to **Notations Laboratories**, supporting instrumentation in **Notations Manufacturing**.
+
 ## Finite alternatives and advisory selection
 
 ```mermaid

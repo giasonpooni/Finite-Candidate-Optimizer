@@ -1,4 +1,4 @@
-# Notations SensorDesign
+# Sensory-Design-Engine
 
 **Compare supplied measurement candidates by local information, uncertainty reduction and declared cost.**
 
